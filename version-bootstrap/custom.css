@@ -3,7 +3,7 @@
     text-align: center;
     padding: 0;
     margin: 0;
-
+    
 }
 .container-fluid{
     padding: 0;
@@ -12,15 +12,17 @@
     background-color: #020618;
 }
 body{
-    background-color: #020618;
+    background-color: oklch(12.9% 0.042 264.695);
     color: ivory;
 }
 aside{
-    background-color: #022F2E;
+    background-color: oklch(39.8% 0.07 227.392);
     height: 100vh;
-    border-radius: 1rem;
 }
 main{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
     padding: 0rem 5rem;
 }
 ul .list-group-item{
@@ -33,17 +35,38 @@ ul .list-group-item{
     height:fit-content;
 }
 section div.card{
-    background-color: #022F2E;
-    border: 0.2rem solid #0D542B;
-    border-radius: 2rem;
-    border-top-left-radius: 0;
-
+    display: flex;
+    background-color: oklch(39.8% 0.07 227.392);
+    /* border: 0.2rem solid #0D542B; */
+    border-radius: 0.3rem;
     color: ivory;
+    min-height:30vh
 }
 .card-title{
     font-size: 2rem;
     font-weight: bolder;
 }
+h5.card-title{
+    font-size: 4.5rem;
+    font-weight: bolder;
+}
 .card-body img{
     width: 80%;
+
+}
+.card-body {
+    align-content: center;
+}
+.icon{
+    border-radius: 50%;
+    width: 100%;
+    background-color: oklch(55.3% 0.195 38.402);
+    border: 0.2rem solid green;
+}
+.navbar .container-fluid{
+    color:ivory;
+    background-color: oklch(39.8% 0.07 227.392);
+}
+.navbar{
+    padding: 0rem !important;
 }
