@@ -1,0 +1,49 @@
+*{
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+
+}
+.container-fluid{
+    padding: 0;
+    margin: 0;
+    
+    background-color: #020618;
+}
+body{
+    background-color: #020618;
+    color: ivory;
+}
+aside{
+    background-color: #022F2E;
+    height: 100vh;
+    border-radius: 1rem;
+}
+main{
+    padding: 0rem 5rem;
+}
+ul .list-group-item{
+    background-color: transparent;
+    color: ivory;
+    padding: 1.5rem 2rem;
+
+}
+.badge{
+    height:fit-content;
+}
+section div.card{
+    background-color: #022F2E;
+    border: 0.2rem solid #0D542B;
+    border-radius: 2rem;
+    border-top-left-radius: 0;
+
+    color: ivory;
+}
+.card-title{
+    font-size: 2rem;
+    font-weight: bolder;
+}
+.card-body img{
+    width: 80%;
+}
