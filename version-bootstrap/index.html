@@ -12,10 +12,13 @@
 </head>
 <body>
     <div class="container-fluid">
+        <!-- Header responsive -->
         <div class="row">
-        <nav class="navbar navbar-expand-lg bg-body-tertiary col-m-0">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary col-12 d-md-none">
             <div class="container-fluid">
-            <a class="navbar-brand" href="#">Navbar</a>
+            <img src="img/logo-fp-blanco.png" class="col-12 navbar-brand" >
+            
+                
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -25,6 +28,7 @@
                     <li class="list-group-item">A second item</li>
                     <li class="list-group-item">A third item</li>
                     <li class="list-group-item">A fourth item</li>
+                    <li class="list-group-item vh-25"></li>
                 </ul>
             </div>
             
@@ -32,9 +36,10 @@
         </nav>
         </div>
         <div class="row">
-            <aside class="col-2" style="padding: 0; display:flex; flex-direction: column; justify-content: space-between;">
+            <!-- Aside/header en pantalla grande -->
+            <aside class="d-none d-md-block col-2 " style="padding: 0; display:flex; flex-direction: column; justify-content: space-between;">
                 <nav>
-                    <img src="img/logo-todoFP.svg" class="col-12" style="background-color:ivory;">
+                    <img src="img/logo-fp-blanco.png" class="col-12" style="background-color:oklch(55.3% 0.195 38.402);">
                     <ul class="list-group list-group-flush" style="padding-top: 2rem;">
                         <li class="list-group-item">An item</li>
                         <li class="list-group-item">A second item</li>
@@ -78,9 +83,9 @@
                         </div>
                         </div>
                     </nav> -->
-            <main class="col-8">
+            <main class="col-8 pt-3 justify-content-md-center">
                 <div class="row" style="justify-content: center;">
-                    <section class="col-4">
+                    <section class="col-12 col-md-4">
                         <div class="card mb-3">
                             <div class="card-body">
                                 <h5 class="card-title">+1M</h5>
@@ -88,7 +93,7 @@
                             </div>
                         </div>
                     </section>
-                    <section class="col-4">
+                    <section class="col-12 col-md-4">
                         <div class="card mb-3">
                             <div class="card-body">
                                 <h5 class="card-title">85%</h5>
@@ -96,11 +101,11 @@
                             </div>
                         </div>
                     </section>
-                    <section class="col-4">
-                        <div class="card mb-3">
-                            <div class="card-body" style="background-color: oklch(55.3% 0.195 38.402);">
-                                <h4 class="card-title">Alertas Activas</h4>
-                                <p class="card-text">Algo importante???</p>
+                    <section class="col-12 col-md-4">
+                        <div class="card mb-3" id="alertas">
+                            <div class="card-body " >
+                                <h5 class="card-title">4</h5>
+                                <p class="card-text">Alertas activas</p>
                             </div>
                         </div>
                     </section>
@@ -118,27 +123,26 @@
                     </section>
                 </div>
             </main>
-            <aside class="col-2">
+            <!-- Menú derecha -->
+            <aside class="col-4 col-md-2">
                 <ul class="list-group list-group-flush" style="padding-top: 2rem;">
-                    <li class="list-group-item row">
-                        
-                    </li>
+                    
                     <li class="list-group-item">
                         <div class="d-flex w-100 justify-content-between" style="flex-direction: column;">
-                            <h5 class="mb-1 col-12">Evento importante</h5>
+                            <h5 class="mb-1 col-12">Evento 1</h5>
                             <p class="mb-1 col-12">Some placeholder content in a paragraph.</p>
 
                         </div>
                     </li>
                     <li class="list-group-item">
                         <div class="d-flex w-100 justify-content-between" style="flex-direction: column;">
-                            <h5 class="mb-1 col-12">Evento importante</h5>
+                            <h5 class="mb-1 col-12">Evento 2</h5>
                             <p class="mb-1 col-12">Some placeholder content in a paragraph.</p>
 
                         </div>
                     </li>
                     <li class="list-group-item"><div class="d-flex w-100 justify-content-between" style="flex-direction: column;">
-                            <h5 class="mb-1 col-12">Evento importante</h5>
+                            <h5 class="mb-1 col-12">Evento 3</h5>
                             <p class="mb-1 col-12">Some placeholder content in a paragraph.</p>
 
                         </div>

@@ -16,13 +16,13 @@ body{
     color: ivory;
 }
 aside{
-    background-color: oklch(39.8% 0.07 227.392);
+    background-color: oklch(39.716% 0.06984 227.223 / 0.3);
+    border: 0.15rem solid oklch(39.716% 0.06984 227.223); 
     height: 100vh;
 }
 main{
     display: flex;
     flex-direction: column;
-    justify-content:space-evenly;
     padding: 0rem 5rem;
 }
 ul .list-group-item{
@@ -31,23 +31,15 @@ ul .list-group-item{
     padding: 1.5rem 2rem;
 
 }
-.badge{
-    height:fit-content;
-}
 section div.card{
-    display: flex;
-    background-color: oklch(39.8% 0.07 227.392);
-    /* border: 0.2rem solid #0D542B; */
+    /* display: flex; */
+    background-color: oklch(39.716% 0.06984 227.223 / 0.3);
+     border: 0.15rem solid oklch(39.716% 0.06984 227.223); 
     border-radius: 0.3rem;
     color: ivory;
-    min-height:30vh
-}
-.card-title{
-    font-size: 2rem;
-    font-weight: bolder;
 }
 h5.card-title{
-    font-size: 4.5rem;
+    font-size: 2rem;
     font-weight: bolder;
 }
 .card-body img{
@@ -69,4 +61,20 @@ h5.card-title{
 }
 .navbar{
     padding: 0rem !important;
+}
+.list-group-item{
+    padding: 1rem !important;
+    width: 100%;
+}
+.navbar img{
+background-color:oklch(55.3% 0.195 38.402);
+width: 30%;
+padding: 0;
+}
+#alertas{
+    background-color: oklch(55.3% 0.195 38.402/0.5);
+    border-color: oklch(55.3% 0.195 38.402);
+}
+.list-group-item{
+    padding-left: 0 !important;
 }
