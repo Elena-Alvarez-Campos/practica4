@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Boostrap version</title>
+    <link rel='stylesheet' href='custom.css'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="text-center bg-slate-950 text-mist-50 flex w-full h-screen gap-4 flex-wrap md:flex-nowrap font-[Montserrat]">
+    <!-- Navbar responsive -->
+     
+     <nav class="bg-body-tertiary h-fit w-12/12  md:hidden bg-cyan-900 flex justify-between px-4">
+        
+        <img src="img/logo-fp-blanco.png" class="bg-orange-700 w-40" >
+        
+            
+        <button>
+            ☰
+        </button>
+        
+    </nav>
+    
+    <!-- Aside/header en pantalla grande -->
+    <aside class="bg-cyan-900/30 hidden md:block w-2/12 border-3 border-cyan-900 border-solid">
+        <nav>
+            <img src="img/logo-fp-blanco.png" class="bg-orange-700 " >
+            <ul class="text-center pt-8" >
+                <li class="py-4">An item</li>
+                <hr>
+                <li class="py-4">A second item</li>
+                <hr>
+
+                <li class="py-4">A third item</li>
+                <hr>
+
+                <li class="py-4">A fourth item</li>
+            </ul>
+            
+        </nav>
+        <nav class="flex justify-center" >
+            <div class=" w-6/12 lg:w-4/12 flex items-center">
+                <img class="bg-orange-700 border-4 border-green-700 border-solid rounded-full h" src="img/247320(1).png">
+            </div>
+            
+        </nav>
+    </aside>
+    <main class="grid w-8/12 h-screen grid-cols-1 md:grid-cols-3 gap-4 pl-4 justify-center items-center">
+        <div class="bg-cyan-900/30 border-3 border-cyan-900 border-solid rounded-md h-fit p-4">
+            <div class="">
+                <h5 class="text-4xl font-bold">+1M</h5>
+                <p class="card-text">Alumnos en fp</p>
+            </div>
+        </div>
+    
+    
+        <div class="bg-cyan-900/30 border-3 border-cyan-900 border-solid rounded-md h-fit p-4">
+            <div class="">
+                <h5 class="text-4xl font-bold">85%</h5>
+                <p class="card-text">Tasa de éxito</p>
+            </div>
+        </div>
+    
+    
+        <div class="bg-orange-700/50 border-3 border-orange-700 border-solid rounded-md h-fit p-4" id="alertas">
+            <div class=" " >
+                <h5 class="text-4xl font-bold">4</h5>
+                <p class="card-text">Alertas activas</p>
+            </div>
+        </div>
+        <div class="flex justify-center bg-cyan-900/30 border-3 border-cyan-900 border-solid rounded-md md:col-start-1 md:col-end-4 h-fit  p-4">
+            <div class="">
+                <h4 class="text-4xl font-bold">Datos por FP</h4>
+                
+                <img src="/version-bootstrap/img/grafica-naranja.png" class="w-full">
+            </div>
+        </div>
+    </main>
+    <!-- Menú derecha -->
+    <aside class="p-3 col-md-2 bg-cyan-900/30 w-3/12 m-0 md:w-2/12 min-h-screen border-3 border-cyan-900 border-solid">
+        <ul >
+            
+            <li >
+                <div class="py-6 d-flex  justify-content-between" >
+                    <h5 class="text-lg">Evento 1</h5>
+                    <p class="w12/12 text-sm">Some placeholder content in a paragraph.</p>
+                </div>
+            </li>
+            <hr>
+
+            <li class="py-6">
+                <div class="py-6 d-flex  justify-content-between" >
+                    <h5 class="text-lg">Evento 2</h5>
+                    <p class=" text-sm">Some placeholder content in a paragraph.</p>
+                </div>
+            </li>
+                <hr>
+
+            <li class="py-6"><div class="py-6 d-flex justify-content-between">
+                    <h5 class="text-lg">Evento 3</h5>
+                    <p class=" text-sm">Some placeholder content in a paragraph.</p>
+                </div>
+            </li>
+        </ul>
+            
+            
+    </aside>
+</body>
+</html>
